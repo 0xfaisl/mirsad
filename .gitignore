@@ -1,0 +1,58 @@
+# ── Raw sanctions data (re-fetchable via data/ scripts) — never commit ──
+data/raw/
+data/cache/
+data/*.xml
+data/*.parquet
+data/*.json
+data/*.csv
+# keep folder docs even though data artifacts are ignored
+!data/README.md
+
+# ── Trained model artifacts (regenerated from train/eval scripts) ──
+models/
+*.joblib
+*.pkl
+*.pickle
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ── Virtual environments ──
+.venv/
+venv/
+env/
+
+# ── Tooling caches ──
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ── Secrets / env ──
+.env
+.env.*
+
+# ── OS / editor ──
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# ── UI (React/Vite frontend) ──
+ui/node_modules/
+ui/dist/
+
+# screenshot helper (local tooling, needs playwright)
+ui/_shot.mjs
+
+# ── Withheld by design (ADR-0001): the runnable adversarial generator ──
+# Internal-only evasion transforms. Local drop-in for the eval harness; never published.
+adversarial/_evasion_impl.py
+
+# Local design references (not ours to redistribute)
+inspo/

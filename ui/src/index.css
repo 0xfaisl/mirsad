@@ -1,0 +1,288 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── MIRSAD Design Tokens (OKLCH) ─────────────────────────────────────── */
+:root {
+  /* Surfaces — warm near-black scale */
+  --bg-0:          oklch(0.15  0.006 50);   /* canvas */
+  --bg-1:          oklch(0.185 0.007 50);   /* panel */
+  --bg-2:          oklch(0.225 0.008 50);   /* raised / row-hover */
+
+  /* Hairlines */
+  --line:          oklch(0.32  0.010 50);
+  --line-bright:   oklch(0.42  0.014 48);
+
+  /* Text — warm off-white scale */
+  --fg:            oklch(0.93  0.008 60);   /* primary */
+  --fg-2:          oklch(0.70  0.010 55);   /* secondary */
+  --fg-3:          oklch(0.55  0.010 55);   /* muted / labels */
+
+  /* Accent — Claude clay-orange (confident, not a rumor) */
+  --accent:        oklch(0.69  0.13  42);   /* ~#D97757 */
+  --accent-bright: oklch(0.745 0.14  45);   /* hover / active / high-confidence */
+  --accent-dim:    oklch(0.58  0.09  42);   /* low-confidence / secondary */
+  --accent-wash:   oklch(0.69  0.13  42 / 0.10); /* selected-row tint */
+  --accent-wash-2: oklch(0.69  0.13  42 / 0.06); /* lighter selected tint */
+
+  /* Negative signal color — cool steel blue (visually distinct from orange) */
+  --neg:           oklch(0.58  0.07  240);
+
+  /* Semantic */
+  --flag:          oklch(0.56  0.17  25);   /* deep red, RARE, high-risk only */
+  --clear:         oklch(0.70  0.09  150);  /* green, dismissed/cleared, sparing */
+}
+
+/* ── Base reset ──────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  background-color: var(--bg-0);
+  color: var(--fg);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.875rem; /* 14px — up from 13px */
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Typography utilities ─────────────────────────────────────────────── */
+.font-mono {
+  font-family: 'JetBrains Mono', Consolas, monospace;
+  font-feature-settings: "tnum" 1;
+}
+
+.font-arabic {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  direction: rtl;
+}
+
+.tabular-nums {
+  font-feature-settings: "tnum" 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Panel corner ticks ──────────────────────────────────────────────── */
+.panel {
+  position: relative;
+}
+
+.panel::before,
+.panel::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-color: var(--line-bright);
+  border-style: solid;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.panel::before {
+  top: 0;
+  left: 0;
+  border-width: 1px 0 0 1px;
+}
+
+.panel::after {
+  top: 0;
+  right: 0;
+  border-width: 1px 1px 0 0;
+}
+
+/* ── Scrollbar styling ───────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--line-bright);
+}
+
+/* ── Selection ───────────────────────────────────────────────────────── */
+::selection {
+  background: var(--accent-wash);
+  color: var(--fg);
+}
+
+/* ── Focus ring ──────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 1px;
+}
+
+/* ── Animations ──────────────────────────────────────────────────────── */
+/* ── Scan grid wave — diagonal brightness sweep across cells ── */
+/* Calm wave: cells pulse very subtly; only the scan crest catches a faint glow */
+@keyframes scan-cell-wave {
+  0%   { opacity: 0.55; }
+  40%  { opacity: 1.0; filter: brightness(1.35); }
+  100% { opacity: 0.55; }
+}
+
+/* No animation on reduced motion — cells static but still visible */
+/* scan-grid-cell class removed: cells use inline longhand animation props to avoid
+   mixing animation shorthand (CSS) with animationDelay (inline), which triggers
+   a React console warning about conflicting transition/animation properties. */
+@media (prefers-reduced-motion: reduce) {
+  .scan-grid-label {
+    animation: none !important;
+  }
+  /* Inline animationName cells are handled by the global reduced-motion rule below */
+}
+
+/* Legacy globe animations — kept for reference, grid replaces globe */
+@keyframes globe-drift {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* scan-pulse animates the accent meridian element's opacity */
+@keyframes scan-pulse {
+  0%, 100% { opacity: 0.7; }
+  50%       { opacity: 1.0; }
+}
+
+/* scanning dot in header — slow breath */
+@keyframes scanning-breath {
+  0%, 100% { opacity: 0.4; }
+  50%       { opacity: 0.9; }
+}
+
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: 0.35; }
+  50%       { opacity: 0.6; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fade-out {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+
+@keyframes zoom-in {
+  from { transform: scale(0.95); }
+  to   { transform: scale(1); }
+}
+
+@keyframes zoom-out {
+  from { transform: scale(1); }
+  to   { transform: scale(0.95); }
+}
+
+@keyframes slide-in-from-top {
+  from { transform: translateY(-4px); }
+  to   { transform: translateY(0); }
+}
+
+@keyframes slide-in-from-bottom {
+  from { transform: translateY(4px); }
+  to   { transform: translateY(0); }
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes arc-draw {
+  from { stroke-dashoffset: var(--arc-len, 500); }
+  to   { stroke-dashoffset: var(--arc-gap, 0); }
+}
+
+@keyframes bar-grow {
+  from { width: 0%; }
+  to   { width: var(--bar-w, 0%); }
+}
+
+@keyframes chart-bar-grow {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+
+.animate-globe-drift {
+  animation: globe-drift 240s linear infinite;
+}
+
+.animate-scan-pulse {
+  animation: scan-pulse 5s ease-in-out infinite;
+}
+
+.animate-scanning-breath {
+  animation: scanning-breath 3s ease-in-out infinite;
+}
+
+.animate-skeleton {
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 200ms ease-out forwards;
+}
+
+.animate-slide-in {
+  animation: slide-in 200ms ease-out forwards;
+}
+
+/* ── View Transitions ────────────────────────────────────────────────── */
+::view-transition-old(dossier-panel) {
+  animation: 160ms ease-out both fade-out-vt;
+}
+::view-transition-new(dossier-panel) {
+  animation: 200ms cubic-bezier(0.22, 1, 0.36, 1) both slide-in-vt;
+}
+
+@keyframes fade-out-vt {
+  to { opacity: 0; transform: translateY(-4px); }
+}
+@keyframes slide-in-vt {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+/* ── Reduced motion ──────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .animate-globe-drift,
+  .animate-scan-pulse {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

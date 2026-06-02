@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sdnList xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><publshInformation>
+    <Publish_Date>05/29/2026</Publish_Date>
+    <Record_Count>19014</Record_Count>
+  </publshInformation>
+  <sdnEntry>
+    <uid>2674</uid>
+    <firstName>Abu</firstName>
+    <lastName>ABBAS</lastName>
+    <title>Director of PALESTINE LIBERATION FRONT - ABU ABBAS FACTION</title>
+    <sdnType>Individual</sdnType>
+    <programList>
+      <program>SDGT</program>
+    </programList>
+    <idList>
+      <id>
+        <uid>185810</uid>
+        <idType>Secondary sanctions risk:</idType>
+        <idNumber>section 1(b) of Executive Order 13224, as amended by Executive Order 13886</idNumber>
+      </id>
+    </idList>
+    <akaList>
+      <aka>
+        <uid>1795</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>ZAYDAN</lastName>
+        <firstName>Muhammad</firstName>
+      </aka>
+    </akaList>
+    <dateOfBirthList>
+      <dateOfBirthItem>
+        <uid>1000</uid>
+        <dateOfBirth>10 Dec 1948</dateOfBirth>
+        <mainEntry>true</mainEntry>
+      </dateOfBirthItem>
+    </dateOfBirthList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>2677</uid>
+    <firstName>Abboud Abdul Latif Hassan</firstName>
+    <lastName>AL-ZOMOR</lastName>
+    <sdnType>Individual</sdnType>
+    <programList>
+      <program>SDGT</program>
+    </programList>
+    <idList>
+      <id>
+        <uid>185813</uid>
+        <idType>Secondary sanctions risk:</idType>
+        <idNumber>section 1(b) of Executive Order 13224, as amended by Executive Order 13886</idNumber>
+      </id>
+      <id>
+        <uid>140122</uid>
+        <idType>Gender</idType>
+        <idNumber>Male</idNumber>
+      </id>
+    </idList>
+    <akaList>
+      <aka>
+        <uid>1796</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>ZUMAR</lastName>
+        <firstName>Abbud</firstName>
+      </aka>
+      <aka>
+        <uid>49609</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>AL-ZUMAR</lastName>
+        <firstName>Abbud</firstName>
+      </aka>
+      <aka>
+        <uid>49610</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>EL-ZOMOR</lastName>
+        <firstName>Aboud Abdul Latif Hasan</firstName>
+      </aka>
+      <aka>
+        <uid>49611</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>AL-ZUMUR</lastName>
+        <firstName>Abood Abdul Latif Hassan</firstName>
+      </aka>
+      <aka>
+        <uid>49612</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>AL-ZAMUR</lastName>
+        <firstName>Abboud Abdul Latif Hassan</firstName>
+      </aka>
+    </akaList>
+    <addressList>
+      <address>
+        <uid>1835</uid>
+        <country>Egypt</country>
+      </address>
+    </addressList>
+    <nationalityList>
+      <nationality>
+        <uid>40121</uid>
+        <country>Egypt</country>
+        <mainEntry>true</mainEntry>
+      </nationality>
+    </nationalityList>
+    <dateOfBirthList>
+      <dateOfBirthItem>
+        <uid>40120</uid>
+        <dateOfBirth>19 Apr 1947</dateOfBirth>
+        <mainEntry>true</mainEntry>
+      </dateOfBirthItem>
+    </dateOfBirthList>
+    <placeOfBirthList>
+      <placeOfBirthItem>
+        <uid>1005</uid>
+        <placeOfBirth>Nahia, Giza, Egypt</placeOfBirth>
+        <mainEntry>true</mainEntry>
+      </placeOfBirthItem>
+    </placeOfBirthList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>3754</uid>
+    <firstName>Mousa Mohammed</firstName>
+    <lastName>ABU MARZOOK</lastName>
+    <title>Political Leader in Amman, Jordan and Damascus, Syria for HAMAS</title>
+    <sdnType>Individual</sdnType>
+    <programList>
+      <program>SDGT</program>
+    </programList>
+    <idList>
+      <id>
+        <uid>1008</uid>
+        <idType>Passport</idType>
+        <idNumber>92/664</idNumber>
+        <idCountry>Egypt</idCountry>
+      </id>
+      <id>
+        <uid>1009</uid>
+        <idType>SSN</idType>
+        <idNumber>523-33-8386</idNumber>
+        <idCountry>United States</idCountry>
+      </id>
+      <id>
+        <uid>185823</uid>
+        <idType>Secondary sanctions risk:</idType>
+        <idNumber>section 1(b) of Executive Order 13224, as amended by Executive Order 13886</idNumber>
+      </id>
+    </idList>
+    <akaList>
+      <aka>
+        <uid>3341</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>MARZUK</lastName>
+        <firstName>Musa Abu</firstName>
+      </aka>
+      <aka>
+        <uid>3342</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>ABU-MARZUQ</lastName>
+        <firstName>Dr. Musa</firstName>
+      </aka>
+      <aka>
+        <uid>3343</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>MARZOOK</lastName>
+        <firstName>Mousa Mohamed Abou</firstName>
+      </aka>
+      <aka>
+        <uid>3344</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>ABU-MARZUQ</lastName>
+        <firstName>Sa'id</firstName>
+      </aka>
+      <aka>
+        <uid>3345</uid>
+        <type>a.k.a.</type>
+        <category>weak</category>
+        <lastName>ABU-'UMAR</lastName>
+      </aka>
+      <aka>
+        <uid>5821</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>MARZOUK</lastName>
+        <firstName>Musa Abu</firstName>
+      </aka>
+    </akaList>
+    <dateOfBirthList>
+      <dateOfBirthItem>
+        <uid>1029</uid>
+        <dateOfBirth>09 Feb 1951</dateOfBirth>
+        <mainEntry>true</mainEntry>
+      </dateOfBirthItem>
+    </dateOfBirthList>
+    <placeOfBirthList>
+      <placeOfBirthItem>
+        <uid>1030</uid>
+        <placeOfBirth>Gaza, Egypt</placeOfBirth>
+        <mainEntry>true</mainEntry>
+      </placeOfBirthItem>
+    </placeOfBirthList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>6903</uid>
+    <firstName>Mahfouz Ould</firstName>
+    <lastName>AL-WALID</lastName>
+    <sdnType>Individual</sdnType>
+    <programList>
+      <program>SDGT</program>
+    </programList>
+    <idList>
+      <id>
+        <uid>185861</uid>
+        <idType>Secondary sanctions risk:</idType>
+        <idNumber>section 1(b) of Executive Order 13224, as amended by Executive Order 13886</idNumber>
+      </id>
+      <id>
+        <uid>139682</uid>
+        <idType>Gender</idType>
+        <idNumber>Male</idNumber>
+      </id>
+    </idList>
+    <akaList>
+      <aka>
+        <uid>4740</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>AL-SHANQITI</lastName>
+        <firstName>Khalid</firstName>
+      </aka>
+      <aka>
+        <uid>4762</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>AL-WALID</lastName>
+        <firstName>Mafouz Walad</firstName>
+      </aka>
+      <aka>
+        <uid>49114</uid>
+        <type>a.k.a.</type>
+        <category>weak</category>
+        <lastName>ABU HAFS THE MAURITANIAN</lastName>
+      </aka>
+    </akaList>
+    <addressList>
+      <address>
+        <uid>47206</uid>
+        <country>Mauritania</country>
+      </address>
+    </addressList>
+    <nationalityList>
+      <nationality>
+        <uid>39681</uid>
+        <country>Mauritania</country>
+        <mainEntry>true</mainEntry>
+      </nationality>
+    </nationalityList>
+    <dateOfBirthList>
+      <dateOfBirthItem>
+        <uid>1210</uid>
+        <dateOfBirth>01 Jan 1975</dateOfBirth>
+        <mainEntry>true</mainEntry>
+      </dateOfBirthItem>
+    </dateOfBirthList>
+    <placeOfBirthList>
+      <placeOfBirthItem>
+        <uid>39680</uid>
+        <placeOfBirth>Mauritania</placeOfBirth>
+        <mainEntry>true</mainEntry>
+      </placeOfBirthItem>
+    </placeOfBirthList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>6905</uid>
+    <firstName>Zayn al-Abidin Muhammad</firstName>
+    <lastName>HUSAYN</lastName>
+    <sdnType>Individual</sdnType>
+    <programList>
+      <program>SDGT</program>
+    </programList>
+    <idList>
+      <id>
+        <uid>4901</uid>
+        <idType>Passport</idType>
+        <idNumber>484824</idNumber>
+        <idCountry>Egypt</idCountry>
+        <issueDate>18 Jan 1984</issueDate>
+      </id>
+      <id>
+        <uid>185862</uid>
+        <idType>Secondary sanctions risk:</idType>
+        <idNumber>section 1(b) of Executive Order 13224, as amended by Executive Order 13886</idNumber>
+      </id>
+      <id>
+        <uid>143340</uid>
+        <idType>Gender</idType>
+        <idNumber>Male</idNumber>
+      </id>
+    </idList>
+    <akaList>
+      <aka>
+        <uid>4784</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>HUSAIN</lastName>
+        <firstName>Zain Al-Abidin Muhammad</firstName>
+      </aka>
+      <aka>
+        <uid>4785</uid>
+        <type>a.k.a.</type>
+        <category>weak</category>
+        <lastName>ABU ZUBAIDA</lastName>
+      </aka>
+      <aka>
+        <uid>10004</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>HUSSEIN</lastName>
+        <firstName>Zayn al-Abidin Muhammad</firstName>
+      </aka>
+      <aka>
+        <uid>10005</uid>
+        <type>a.k.a.</type>
+        <category>strong</category>
+        <lastName>ABU ZUBEIDAH</lastName>
+        <firstName>Zeinulabideen Muhammed Husein</firstName>
+      </aka>
+      <aka>
+        <uid>52469</uid>
+        <type>a.k.a.</type>
+        <category>weak</category>
+        <lastName>ABU ZUBAYDAH</lastName>
+      </aka>
+    </akaList>
+    <addressList>
+      <address>
+        <uid>50102</uid>
+        <address1>Guantanamo Bay detention center</address1>
+        <country>Cuba</country>
+      </address>
+    </addressList>
+    <nationalityList>
+      <nationality>
+        <uid>5416</uid>
+        <country>Palestinian</country>
+        <mainEntry>true</mainEntry>
+      </nationality>
+    </nationalityList>
+    <dateOfBirthList>
+      <dateOfBirthItem>
+        <uid>1211</uid>
+        <dateOfBirth>12 Mar 1971</dateOfBirth>
+        <mainEntry>true</mainEntry>
+      </dateOfBirthItem>
+    </dateOfBirthList>
+    <placeOfBirthList>
+      <placeOfBirthItem>
+        <uid>1212</uid>
+        <placeOfBirth>Riyadh, Saudi Arabia</placeOfBirth>
+        <mainEntry>true</mainEntry>
+      </placeOfBirthItem>
+    </placeOfBirthList>
+  </sdnEntry>
+  </sdnList>
