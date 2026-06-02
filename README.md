@@ -134,15 +134,9 @@ mirsad/
 
 Python 3.12, `lxml`, `rapidfuzz`, `jellyfish`, `scikit-learn`, `shap`, `pandas`, `matplotlib`, FastAPI, `uvicorn`, `pytest`. Front-end: React, Vite, TypeScript, Tailwind, shadcn/ui, Radix.
 
-## What I learned, and what is next
-
-The headline I am proud of is not a returns-style flex, it is the **discipline**: an entity-disjoint split, a fixed operating point, the metric the problem actually demands (recall at a fixed false-positive rate, not accuracy), and a two-sided result reported without spin. The hardest real bug was capturing Arabic at all: the names live in a UN field (`NAME_ORIGINAL_SCRIPT`) the briefs never mentioned, and a stale OFAC namespace would otherwise have silently parsed zero entities.
-
-**Pass 2** adds the deep Siamese similarity encoder (which should close the ≤1% false-positive gap), latency hardening, and an entity-graph view.
-
 ## Data and license
 
-All data is open and public (OFAC SDN, UN Consolidated). No bank data, no private feeds, no NDA. This is a portfolio project built to demonstrate the screening problem class, not a deployed compliance system.
+All data is open and public (OFAC SDN, UN Consolidated). No bank data, no private feeds, no NDA. This is a portfolio project built to demonstrate the screening problem class, not a deployed compliance system. The code is released under the [MIT License](LICENSE).
 
 ## Where the deeper knowledge lives
 
